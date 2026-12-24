@@ -18,4 +18,4 @@
 
 *การ์ดอวยพรจากรูปหมู่ ซ่อนข้อมูลส่วนตัวไว้ในรูปด้วย Steganography*
 
-ลิงก์ส่งงาน: [Steg](https://fivegi.github.io/Steg)
+ลิงก์ส่งงาน: [Merry Christmas Card](https://fivegi.github.io/Steg)
